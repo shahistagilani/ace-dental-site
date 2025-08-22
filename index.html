@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACE Dental Clinic – Smile Consultation Assistant</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      color: #1f2937;
+    }
+    header {
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      color: #2563eb;
+    }
+    p {
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      line-height: 1.5;
+    }
+    .agent-box {
+      padding: 1.5rem;
+      border-radius: 1rem;
+      background: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to ACE Dental Clinic</h1>
+    <p>Your smile matters to us.
+       Meet our friendly voice assistant, here to guide you through our dental aesthetic treatments and help book a free smile consultation.</p>
+  </header>
+
+  <div class="agent-box">
+    <!-- ElevenLabs Voice Agent Embed -->
+    <elevenlabs-convai agent-id="agent_5901k38f6dq5f9trc9jrqceyaffe"></elevenlabs-convai>
+    <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+  </div>
+</body>
+</html>
